@@ -49,31 +49,3 @@ Aşama 4: Alternatiflerin Karşılaştırılması ve En Uygun Güzergahın Belir
 Oluşturulan güzergahlar uzunluk, eğim, güvenlik ve ulaşım uygunluğu bakımından karşılaştırılacaktır. Sonuçlar tematik haritalar ve karşılaştırma tabloları ile sunulacaktır.
 En uygun güzergah belirlenerek bisiklet ve elektrikli scooter ulaşımına yönelik öneriler geliştirilecektir.
 
-8. Kullanılacak CBS Analiz Yöntemleri
-•	Eğim Analizi: Yolların bulunduğu alanların eğim durumunu değerlendirmek.
-•	Ağ Analizi: Mevcut yol ağı üzerinden ulaşım bağlantılarını incelemek.
-•	En Kısa Yol Analizi: Başlangıç ve hedef noktaları arasındaki alternatif rotaları belirlemek.
-•	Uygunluk Analizi: Farklı kriterleri birlikte değerlendirerek güzergâh uygunluğunu incelemek.
-•	Ağırlıklı Çakıştırma: Belirlenen kriterleri önem derecelerine göre birleştirmek.
-Ve bu yöntemlerin kullanılabilir veri ve proje kapsamına göre uygulanması planlandı.
-
-9. Beklenen Proje Çıktıları
-Proje sonunda aşağıdaki çıktıların elde edilmesi hedeflenmektedir:
-1.	Çalışma alanını gösteren konum haritası.
-2.	Öğrenci yurtları ve üniversite arasındaki yol ağı haritası.
-3.	Arazi eğim haritası.
-4.	Bisiklet ve elektrikli scooter güzergah uygunluk haritası.
-5.	Alternatif güzergahları gösteren karşılaştırma haritası.
-6.	En uygun güzergâha ilişkin değerlendirme raporu.
-  
-9. Beklenen Sonuç
-Bu çalışma ile Karabük'te öğrenci yurtları ile Karabük Üniversitesi arasında bisiklet ve elektrikli scooter kullanımına uygun güzergahların CBS teknikleriyle belirlenmesi hedeflenmektedir.
-Yalnızca en kısa mesafenin değil; eğim, yol özellikleri, trafik güvenliği ve arazi kullanımının da dikkate alınmasıyla daha güvenli ve sürdürülebilir ulaşım alternatiflerinin ortaya konulması amaçlanmaktadır.
-Not: Bu depo proje planını ve yöntemini açıklamaktadır. Haritalar, analizler ve güzergâh karşılaştırmaları uygulama aşamasında hazırlanarak eklenecektir.
-10. Veri Kaynakları
-•	OpenStreetMap: https://www.openstreetmap.org/
-•	QGIS: https://qgis.org/
-•	Google Earth Pro: https://earth.google.com/
-•	Copernicus Data Space: https://dataspace.copernicus.eu/
-•	GitHub: https://github.com/
-Kullanılan verilerin kaynakları ve lisans koşulları proje tamamlandığında ayrıca belirtilecektir.
