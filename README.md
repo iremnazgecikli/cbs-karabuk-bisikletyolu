@@ -1,20 +1,26 @@
 # cbs-karabuk-bisikletyolu
 Karabük’te öğrenci yurtları ile Karabük Üniversitesi arasında bisiklet ve elektrikli scooter kullanımına uygun güzergâhların CBS yöntemleriyle belirlenmesini amaçlayan bir proje.
 Karabük İlinde Bisiklet ve Elektrikli Scooter Güzergâhlarının CBS Tabanlı Analizi
+
 1. Proje Nedir ?
 Bu proje, Karabük'teki öğrenci yurtları ve Karabük Üniversitesi arasındaki otobüs ve dolmuşların doluluğu veya keyifsel nedenlerle bisiklet ve elektrikli scooter kullanılması için uygun ulaşım güzergâhlarının Coğrafi Bilgi Sistemleri (CBS) kullanılarak belirlenmesini amaçlanan bir projedir.
 Çalışmada halihazırda olan yol ağı, arazi eğimi, yol genişliği, trafik yoğunluğu ve ulaşım güvenliği vs. kriterler değerlendirilecektir. Bu kriterler değerlendirildikten sonra farklı güzergâh alternatifleri oluşturularak en uygun ulaşım rotasının belirlenmesi hedeflenmektedir.
-2. Projenin Amacı Nedir ?
+
+3. Projenin Amacı Nedir ?
 Projenin asıl amacı, öğrencilerin yurtlardan üniversiteye daha güvenli, erişilebilir ve sürdürülebilir ulaşım sağlayabilmeleri için bisiklet ve elektrikli scooter kullanımına uygun güzergâhları belirlemektir. Bunun için :
 •	Öğrenci yurtları ile üniversite arasındaki ulaşım bağlantıları incelenecektir.
 •	Mevcut yol ağı CBS ortamına aktarılacaktır.
 •	Yol eğimi ve ulaşım koşulları analiz edilecektir.
 •	Alternatif güzergâhlar oluşturulacaktır.
 •	Uygunluk kriterleri karşılaştırılarak en uygun güzergâh önerilecektir.
-3. Çalışma Alanı
+
+
+5. Çalışma Alanı
 Çalışma alanı Karabük ilinde bulunan öğrenci yurtları ile Karabük Üniversitesi Demir Çelik Merkez Kampüsü arasındaki ulaşım bağlantılarını kapsamaktadır.
 Analizlerde öğrenci yurtları başlangıç noktaları, üniversite kampüsü ise hedef nokta olarak değerlendirilecektir. Kesin çalışma alanı, kullanılacak yurt konumları ve yol ağı verileri doğrultusunda belirlenecektir.
-4. Kullanılacak Yazılımlar ve Araçlar
+
+
+7. Kullanılacak Yazılımlar ve Araçlar
 Yazılım ve Araç	Kullanım Amacı
 QGIS	CBS haritalama ve mekansal analiz
 Google Earth Pro	Uydu görüntülerinin ve çalışma alanının incelenmesi
@@ -23,7 +29,7 @@ Copernicus DEM	Yükseklik ve eğim verilerinin elde edilmesi
 GitHub	Proje dosyalarının ve sonuçların paylaşılması
 
 
-5. Kullanılacak Veriler
+8. Kullanılacak Veriler
 Projede kullanılması planlanan veriler aşağıda verilmiştir :
 •	Öğrenci yurtlarının konumları
 •	Karabük Üniversitesi Merkez Kampüsü konumu
@@ -33,7 +39,9 @@ Projede kullanılması planlanan veriler aşağıda verilmiştir :
 •	Trafik yoğunluğu ve güvenlik bilgileri
 •	Arazi kullanımı ve imar planı verileri
 Verilerin erişilebilirliği ve güncelliği kontrol edilecek, kullanılan kaynaklar proje içerisinde belirtilecektir.
-6. Uygulanacak Yöntem
+
+
+9. Uygulanacak Yöntem
 Proje planlanan dört temel aşamadan oluşmaktadır.
 Aşama 1: Problemin Tanımlanması ve Çalışma Alanının Belirlenmesi
 Öncelikle öğrenci yurtları ile Karabük Üniversitesi arasındaki ulaşım problemi tanımlanacaktır. Çalışma alanı belirlenerek başlangıç ve bitiş noktaları harita üzerinde gösterilecektir.
@@ -49,3 +57,34 @@ Aşama 4: Alternatiflerin Karşılaştırılması ve En Uygun Güzergahın Belir
 Oluşturulan güzergahlar uzunluk, eğim, güvenlik ve ulaşım uygunluğu bakımından karşılaştırılacaktır. Sonuçlar tematik haritalar ve karşılaştırma tabloları ile sunulacaktır.
 En uygun güzergah belirlenerek bisiklet ve elektrikli scooter ulaşımına yönelik öneriler geliştirilecektir.
 
+
+10. Kullanılacak CBS Analiz Yöntemleri
+- Eğim Analizi (Slope): Yolların bulunduğu alanların eğim durumunu değerlendirmek.
+- Ağ Analizi (Network Analysis): Mevcut yol ağı üzerinden ulaşım bağlantılarını incelemek.
+- En Kısa Yol Analizi (Shortest Path): Başlangıç ve hedef noktaları arasındaki alternatif rotaları belirlemek.
+- Uygunluk Analizi (Suitability Analysis): Farklı kriterleri birlikte değerlendirerek güzergâh uygunluğunu incelemek.
+- Ağırlıklı Çakıştırma (Weighted Overlay): Belirlenen kriterleri önem derecelerine göre birleştirmek.
+Bu yöntemler, kullanılabilir veri ve proje kapsamına göre uygulanacaktır.
+
+11. Beklenen Proje Çıktıları
+Proje sonunda aşağıdaki çıktıların elde edilmesi hedeflenmektedir:
+1. Çalışma alanını gösteren konum haritası.
+2. Öğrenci yurtları ve üniversite arasındaki yol ağı haritası.
+3. Arazi eğim haritası.
+4. Bisiklet ve elektrikli scooter güzergâh uygunluk haritası.
+5. Alternatif güzergâhları gösteren karşılaştırma haritası.
+6. En uygun güzergâha ilişkin değerlendirme raporu.
+7. 
+9. Beklenen Sonuç
+Bu çalışma ile Karabük'te öğrenci yurtları ile Karabük Üniversitesi arasında bisiklet ve elektrikli scooter kullanımına uygun güzergâhların CBS teknikleriyle belirlenmesi hedeflenmektedir.
+
+Yalnızca en kısa mesafenin değil; eğim, yol özellikleri, trafik güvenliği ve arazi kullanımının da dikkate alınmasıyla daha güvenli ve sürdürülebilir ulaşım alternatiflerinin ortaya konulması amaçlanmaktadır.
+
+Not: Bu depo proje planını ve yöntemini açıklamaktadır. Haritalar, analizler ve güzergâh karşılaştırmaları uygulama aşamasında hazırlanarak eklenecektir.
+10. Veri Kaynakları
+- OpenStreetMap: https://www.openstreetmap.org/
+- QGIS: https://qgis.org/
+- Google Earth Pro: https://earth.google.com/
+- Copernicus Data Space: https://dataspace.copernicus.eu/
+- GitHub: https://github.com/
+Kullanılan verilerin kaynakları ve lisans koşulları proje tamamlandığında ayrıca belirtilecektir.
