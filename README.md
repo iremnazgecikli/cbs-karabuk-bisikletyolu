@@ -48,14 +48,16 @@ Bu kriterler doğrultusunda üç farklı güzergah alternatifi oluşturulması p
 Aşama 4: Alternatiflerin Karşılaştırılması ve En Uygun Güzergahın Belirlenmesi
 Oluşturulan güzergahlar uzunluk, eğim, güvenlik ve ulaşım uygunluğu bakımından karşılaştırılacaktır. Sonuçlar tematik haritalar ve karşılaştırma tabloları ile sunulacaktır.
 En uygun güzergah belirlenerek bisiklet ve elektrikli scooter ulaşımına yönelik öneriler geliştirilecektir.
-7. Kullanılacak CBS Analiz Yöntemleri
+
+8. Kullanılacak CBS Analiz Yöntemleri
 •	Eğim Analizi: Yolların bulunduğu alanların eğim durumunu değerlendirmek.
 •	Ağ Analizi: Mevcut yol ağı üzerinden ulaşım bağlantılarını incelemek.
 •	En Kısa Yol Analizi: Başlangıç ve hedef noktaları arasındaki alternatif rotaları belirlemek.
 •	Uygunluk Analizi: Farklı kriterleri birlikte değerlendirerek güzergâh uygunluğunu incelemek.
 •	Ağırlıklı Çakıştırma: Belirlenen kriterleri önem derecelerine göre birleştirmek.
 Ve bu yöntemlerin kullanılabilir veri ve proje kapsamına göre uygulanması planlandı.
-8. Beklenen Proje Çıktıları
+
+9. Beklenen Proje Çıktıları
 Proje sonunda aşağıdaki çıktıların elde edilmesi hedeflenmektedir:
 1.	Çalışma alanını gösteren konum haritası.
 2.	Öğrenci yurtları ve üniversite arasındaki yol ağı haritası.
@@ -63,6 +65,7 @@ Proje sonunda aşağıdaki çıktıların elde edilmesi hedeflenmektedir:
 4.	Bisiklet ve elektrikli scooter güzergah uygunluk haritası.
 5.	Alternatif güzergahları gösteren karşılaştırma haritası.
 6.	En uygun güzergâha ilişkin değerlendirme raporu.
+  
 9. Beklenen Sonuç
 Bu çalışma ile Karabük'te öğrenci yurtları ile Karabük Üniversitesi arasında bisiklet ve elektrikli scooter kullanımına uygun güzergahların CBS teknikleriyle belirlenmesi hedeflenmektedir.
 Yalnızca en kısa mesafenin değil; eğim, yol özellikleri, trafik güvenliği ve arazi kullanımının da dikkate alınmasıyla daha güvenli ve sürdürülebilir ulaşım alternatiflerinin ortaya konulması amaçlanmaktadır.
