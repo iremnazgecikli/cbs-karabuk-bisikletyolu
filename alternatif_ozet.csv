@@ -1,0 +1,4 @@
+﻿alt_kod,alt_adi,ort_uzunluk_km,ort_scooter_dk,ort_bisiklet_dk,ort_egim_pct,ort_cikis_m,ort_yuksek_trafik_pct,ort_guvenlik,ort_uygunluk,onerilen_sayisi
+Alt-1,En Kısa Mesafe,4.39,19.41,25.34,5.85,76.62,29.84,3.2,3.52,3
+Alt-2,En Güvenli / Düşük Trafik,5.05,22.52,29.46,5.89,95.46,4.48,3.83,3.64,4
+Alt-3,Ağırlıklı Uygun (Eğim+Güvenlik),4.84,21.11,27.46,5.25,74.36,31.18,3.31,3.71,2
