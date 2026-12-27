@@ -74,7 +74,7 @@ Bu yöntemler, kullanılabilir veri ve proje kapsamına göre uygulanacaktır.
   4. Bisiklet ve elektrikli scooter güzergâh uygunluk haritası.
   5. Alternatif güzergâhları gösteren karşılaştırma haritası.
   6. En uygun güzergâha ilişkin değerlendirme raporu.
-  7. 
+     
 9. Beklenen Sonuç
 Bu çalışma ile Karabük'te öğrenci yurtları ile Karabük Üniversitesi arasında bisiklet ve elektrikli scooter kullanımına uygun güzergâhların CBS teknikleriyle belirlenmesi hedeflenmektedir.
 
