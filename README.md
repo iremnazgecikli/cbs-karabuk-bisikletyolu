@@ -89,3 +89,13 @@ Not: Bu depo proje planını ve yöntemini açıklamaktadır. Haritalar, analizl
 - Copernicus Data Space: https://dataspace.copernicus.eu/
 - GitHub: https://github.com/
 Kullanılan verilerin kaynakları ve lisans koşulları proje tamamlandığında ayrıca belirtilecektir.
+
+## Haritalar
+
+![Konum Haritası](1_konum_haritasi.png)
+![Yol Ağı Haritası](2_yol_agi_haritasi.png)
+![Eğim Haritası](3_egim_haritasi.png)
+![Uygunluk Haritası](4_uygunluk_haritasi.png)
+![Alternatif Güzergâhlar](5_alternatif_guzergahlar.png)
+![Alternatif Güzergâhlar Genel](5b_alternatif_guzergahlar_genel.png)
+
